@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reset ton corps avec la Sunnah — Mini-guide gratuit | Psycoeurlogie</title>
+<meta name="description" content="Un rééquilibrage complet du corps, de l'esprit et de l'âme, enraciné dans la Sunnah et soutenu par la science moderne. Mini-guide gratuit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory: #f7f1ea;
+    --ivory-deep: #ede4d8;
+    --rose: #d4a5a0;
+    --rose-soft: #e8c8c4;
+    --burgundy: #5c2a2f;
+    --burgundy-deep: #3d1c20;
+    --ink: #2a1d1f;
+    --ink-soft: #5a4a4c;
+    --gold: #b8956a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f7f1ea !important;
+    color: var(--ink);
+    line-height: 1.6;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+  html { background: #f7f1ea; }
+  ::selection { background: var(--burgundy); color: var(--ivory); }
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    pointer-events: none; z-index: 1;
+    opacity: 0.4;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.3 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 2; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    padding: 24px 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+    background: rgba(247, 241, 234, 0.7);
+    border-bottom: 1px solid rgba(92, 42, 47, 0.08);
+  }
+  .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px; font-weight: 500;
+    letter-spacing: 0.02em; color: var(--burgundy);
+  }
+  .logo em { font-style: italic; color: var(--rose); }
+  .nav-cta {
+    font-size: 13px; letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid var(--burgundy);
+    border-radius: 100px;
+    transition: all 0.3s ease;
+  }
+  .nav-cta:hover { background: var(--burgundy); color: var(--ivory); }
+
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 140px 0 80px;
+    position: relative;
+    background: var(--ivory);
+  }
+  .hero-bg {
+    position: absolute;
+    top: 50%; right: -10%;
+    transform: translateY(-50%);
+    width: 60vw; height: 60vw;
+    max-width: 700px; max-height: 700px;
+    background: radial-gradient(circle, var(--rose-soft) 0%, transparent 70%);
+    opacity: 0.5; filter: blur(60px);
+    z-index: 0;
+    animation: drift 20s ease-in-out infinite alternate;
+  }
+  @keyframes drift {
+    0% { transform: translate(0, -50%) scale(1); }
+    100% { transform: translate(-30px, -55%) scale(1.1); }
+  }
+  .hero-content { position: relative; z-index: 2; max-width: 820px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 12px;
+    font-size: 12px; letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    margin-bottom: 32px;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+  }
+  .eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--burgundy); }
+  h1.hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(44px, 6.5vw, 82px);
+    font-weight: 400; line-height: 1.05;
+    color: var(--burgundy-deep);
+    margin-bottom: 32px;
+    letter-spacing: -0.01em;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.15s forwards;
+  }
+  h1.hero-title em { font-style: italic; color: var(--rose); font-weight: 300; }
+  .hero-sub {
+    font-size: 19px; line-height: 1.7;
+    color: var(--ink-soft);
+    max-width: 600px; margin-bottom: 48px;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.3s forwards;
+  }
+  .cta-btn {
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 20px 36px;
+    background: var(--burgundy); color: var(--ivory);
+    text-decoration: none;
+    font-size: 15px; font-weight: 500; letter-spacing: 0.05em;
+    border-radius: 100px; border: none; cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative; overflow: hidden;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.45s forwards;
+  }
+  .cta-btn::before {
+    content: ''; position: absolute; inset: 0;
+    background: var(--burgundy-deep);
+    transform: translateY(100%);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .cta-btn span { position: relative; z-index: 1; }
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 20px 40px -12px rgba(92, 42, 47, 0.4); }
+  .cta-btn:hover::before { transform: translateY(0); }
+  .cta-btn .arrow { transition: transform 0.3s ease; position: relative; z-index: 1; }
+  .cta-btn:hover .arrow { transform: translateX(4px); }
+  .cta-meta {
+    margin-top: 20px;
+    font-size: 13px; color: var(--ink-soft); letter-spacing: 0.03em;
+    opacity: 0;
+    animation: fadeUp 1s ease 0.6s forwards;
+  }
+  .cta-meta span { display: inline-flex; align-items: center; gap: 6px; margin-right: 20px; }
+  .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  section { padding: 120px 0; position: relative; }
+  .section-eyebrow {
+    font-size: 11px; letter-spacing: 0.25em;
+    text-transform: uppercase; color: var(--rose);
+    margin-bottom: 20px; font-weight: 500;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 400; line-height: 1.1;
+    color: var(--burgundy-deep);
+    margin-bottom: 48px;
+    max-width: 820px;
+  }
+  .section-title em { font-style: italic; color: var(--rose); }
+
+  .manifesto { background: var(--ivory-deep); text-align: center; }
+  .manifesto .container { max-width: 820px; }
+  .manifesto-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.5; color: var(--burgundy-deep);
+    font-weight: 400; font-style: italic;
+  }
+  .manifesto-text::before, .manifesto-text::after {
+    content: '"';
+    font-size: 60px; color: var(--rose);
+    line-height: 0; vertical-align: middle;
+    margin: 0 8px; opacity: 0.6;
+  }
+
+  .promise-intro { font-size: 17px; color: var(--ink-soft); max-width: 620px; line-height: 1.7; }
+  .promise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 56px;
+  }
+  .promise-item { text-align: center; padding: 0 16px; }
+  .promise-symbol {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px; font-style: italic;
+    color: var(--rose); line-height: 1;
+    margin-bottom: 20px;
+  }
+  .promise-item h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 500;
+    color: var(--burgundy-deep);
+    margin-bottom: 12px;
+  }
+  .promise-item p { font-size: 15px; color: var(--ink-soft); line-height: 1.7; }
+
+  .days-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 64px;
+  }
+  .day-card {
+    background: var(--ivory);
+    padding: 40px 32px;
+    border-radius: 4px;
+    border: 1px solid rgba(92, 42, 47, 0.1);
+    transition: all 0.4s ease;
+    position: relative;
+  }
+  .day-card:hover {
+    border-color: var(--rose);
+    transform: translateY(-4px);
+    box-shadow: 0 30px 60px -20px rgba(92, 42, 47, 0.15);
+  }
+  .day-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px; font-weight: 500; font-style: italic;
+    color: var(--rose);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin-bottom: 16px;
+  }
+  .day-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px; font-weight: 500;
+    color: var(--burgundy-deep);
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+  .day-card p { color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+  .days-note {
+    margin-top: 48px; font-size: 14px;
+    color: var(--ink-soft); font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .inside { background: linear-gradient(180deg, var(--ivory) 0%, var(--ivory-deep) 100%); }
+  .inside-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px; align-items: center;
+  }
+  .inside-list { list-style: none; }
+  .inside-list li {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(92, 42, 47, 0.1);
+    font-size: 16px; color: var(--ink);
+    display: flex; align-items: flex-start; gap: 16px;
+    transition: padding 0.3s ease;
+  }
+  .inside-list li:hover { padding-left: 8px; }
+  .inside-list li::before {
+    content: '';
+    flex-shrink: 0;
+    width: 8px; height: 8px;
+    background: var(--rose); border-radius: 50%;
+    margin-top: 8px;
+  }
+  .inside-list li:last-child { border-bottom: none; }
+
+  .inside-visual {
+    aspect-ratio: 3/4;
+    background: linear-gradient(135deg, var(--rose-soft) 0%, var(--burgundy) 100%);
+    border-radius: 4px;
+    position: relative; overflow: hidden;
+    box-shadow: 0 40px 80px -20px rgba(92, 42, 47, 0.3);
+  }
+  .inside-visual::before {
+    content: ''; position: absolute; inset: 24px;
+    border: 1px solid rgba(247, 241, 234, 0.3);
+    border-radius: 2px;
+  }
+  .inside-visual-text {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    color: var(--ivory); text-align: center;
+    padding: 40px;
+  }
+  .inside-visual-text .symbol {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 70px; font-style: italic;
+    line-height: 1; margin-bottom: 24px;
+    opacity: 0.7;
+  }
+  .inside-visual-text h4 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px; font-weight: 400;
+    margin-bottom: 8px; letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+  .inside-visual-text p {
+    font-size: 12px; letter-spacing: 0.2em;
+    text-transform: uppercase;
+    opacity: 0.85; margin-top: 12px;
+  }
+
+  .bridge {
+    background: var(--burgundy-deep);
+    color: var(--ivory);
+    text-align: center;
+    overflow: hidden; position: relative;
+  }
+  .bridge::before {
+    content: ''; position: absolute;
+    top: 20%; left: 50%; transform: translateX(-50%);
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(212, 165, 160, 0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .bridge .container { position: relative; z-index: 2; }
+  .bridge .section-title { color: var(--ivory); margin-left: auto; margin-right: auto; }
+  .bridge .section-title em { color: var(--rose-soft); font-style: italic; }
+  .bridge-eyebrow { color: var(--rose-soft) !important; }
+  .bridge-text {
+    font-size: 18px; line-height: 1.8;
+    color: var(--ivory); opacity: 0.92;
+    max-width: 620px; margin: 0 auto 56px;
+  }
+
+  .ebook-card {
+    background: var(--ivory);
+    border-radius: 4px;
+    padding: 56px 48px 48px;
+    max-width: 540px; margin: 0 auto;
+    text-align: left; position: relative;
+    box-shadow: 0 40px 80px -20px rgba(0, 0, 0, 0.4);
+  }
+  .ebook-badge {
+    position: absolute; top: -14px;
+    left: 50%; transform: translateX(-50%);
+    background: var(--gold); color: var(--ivory);
+    padding: 8px 20px;
+    font-size: 11px; letter-spacing: 0.2em;
+    text-transform: uppercase; font-weight: 600;
+    border-radius: 100px; white-space: nowrap;
+  }
+  .ebook-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px; font-weight: 500;
+    margin-bottom: 6px;
+    color: var(--burgundy-deep); line-height: 1.1;
+  }
+  .ebook-subtitle {
+    color: var(--ink-soft); font-size: 15px;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .ebook-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--rose), transparent);
+    margin: 28px 0;
+  }
+  .price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  .ebook-card .price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 56px; color: var(--burgundy);
+    font-style: italic; line-height: 1;
+  }
+  .price-old {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    color: var(--ink-soft);
+    text-decoration: line-through;
+    text-decoration-color: var(--rose);
+    opacity: 0.6;
+  }
+  .price-discount {
+    background: var(--gold);
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    padding: 4px 10px;
+    border-radius: 100px;
+    text-transform: uppercase;
+  }
+  .ebook-card .price-meta {
+    font-size: 13px; color: var(--ink-soft);
+    letter-spacing: 0.05em; margin-bottom: 32px;
+  }
+  .ebook-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    color: var(--burgundy-deep);
+    line-height: 1.5;
+    margin-bottom: 28px;
+    padding-top: 8px;
+    border-top: 1px solid rgba(92, 42, 47, 0.1);
+    padding-top: 24px;
+  }
+  .ebook-tagline em { font-style: italic; color: var(--rose); }
+  .ebook-features { list-style: none; margin-bottom: 36px; }
+  .ebook-features li {
+    padding: 11px 0; color: var(--ink); font-size: 15px;
+    display: flex; align-items: flex-start; gap: 14px;
+    line-height: 1.5;
+  }
+  .ebook-features li::before {
+    content: '✦'; color: var(--gold);
+    flex-shrink: 0; font-size: 14px; margin-top: 2px;
+  }
+  .cta-btn-light {
+    display: inline-flex; align-items: center; gap: 14px;
+    padding: 20px 36px;
+    background: var(--burgundy); color: var(--ivory);
+    text-decoration: none;
+    font-size: 15px; font-weight: 500; letter-spacing: 0.05em;
+    border-radius: 100px;
+    transition: all 0.3s ease;
+    width: 100%; justify-content: center;
+  }
+  .cta-btn-light:hover {
+    background: var(--burgundy-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 16px 32px -10px rgba(92, 42, 47, 0.5);
+  }
+
+  .final { text-align: center; padding: 160px 0; }
+  .final .container { max-width: 720px; }
+  .final-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(30px, 4.2vw, 48px);
+    font-weight: 400; line-height: 1.25;
+    color: var(--burgundy-deep);
+    margin-bottom: 48px; font-style: italic;
+  }
+  .final-quote em { color: var(--rose); }
+
+  footer {
+    border-top: 1px solid rgba(92, 42, 47, 0.1);
+    padding: 48px 0; text-align: center;
+  }
+  footer .logo { margin-bottom: 16px; display: block; }
+  footer p { font-size: 13px; color: var(--ink-soft); letter-spacing: 0.03em; }
+  footer a {
+    color: var(--burgundy); text-decoration: none;
+    border-bottom: 1px solid var(--rose);
+    transition: color 0.3s;
+  }
+  footer a:hover { color: var(--rose); }
+
+  .reveal {
+    opacity: 0; transform: translateY(30px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 768px) {
+    nav { padding: 16px 24px; }
+    .container { padding: 0 24px; }
+    .nav-cta { padding: 8px 14px; font-size: 11px; }
+    section { padding: 80px 0; }
+    .hero { padding: 120px 0 60px; }
+    .promise-grid { grid-template-columns: 1fr; gap: 40px; }
+    .inside-grid { grid-template-columns: 1fr; gap: 48px; }
+    .inside-visual { max-width: 320px; margin: 0 auto; }
+    .ebook-card { padding: 32px 24px; }
+    .final { padding: 100px 0; }
+    .cta-btn, .cta-btn-light { padding: 18px 28px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Reset <em>ton cœur</em></div>
+  <a href="https://www.instagram.com/" class="nav-cta">Le mini-guide</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Mini-guide gratuit — Téléchargement immédiat</div>
+      <h1 class="hero-title">Reset ton corps <em>avec la Sunnah</em>.</h1>
+      <p class="hero-sub">Un protocole de 7 jours pour réaligner ton corps, ton esprit et ton âme — enraciné dans la Sunnah, soutenu par la science moderne. Pour celles qui veulent retrouver leur énergie sans s'épuiser.</p>
+      <a href="https://www.instagram.com/" class="cta-btn">
+        <span>Recevoir le protocole</span>
+        <span class="arrow">→</span>
+      </a>
+      <div class="cta-meta">
+        <span><span class="dot"></span> Livré en DM Instagram</span>
+        <span><span class="dot"></span> 100% gratuit</span>
+        <span><span class="dot"></span> 7 jours d'application</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto reveal">
+  <div class="container">
+    <p class="manifesto-text">Prendre soin de toi est un acte d'obéissance. Quand ton corps, ton esprit et ton âme sont alignés — l'adoration, la concentration et l'énergie deviennent naturelles.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="container">
+    <div class="section-eyebrow">La promesse</div>
+    <h2 class="section-title">Un rééquilibrage <em>complet</em>, en 7 jours.</h2>
+    <p class="promise-intro">Ce reset n'est pas un défi de plus. C'est un retour au rythme naturel qu'Allah a conçu pour toi — celui qui nourrit ton corps, clarifie ton esprit et renforce ton cœur.</p>
+    <div class="promise-grid">
+      <div class="promise-item">
+        <div class="promise-symbol">i.</div>
+        <h4>Le corps</h4>
+        <p>Restaurer ton énergie, ton sommeil et ta vitalité par des micro-habitudes ancrées dans la Sunnah.</p>
+      </div>
+      <div class="promise-item">
+        <div class="promise-symbol">ii.</div>
+        <h4>L'esprit</h4>
+        <p>Retrouver une clarté mentale calme, sans brouillard ni fatigue chronique — par le dhikr et le rythme.</p>
+      </div>
+      <div class="promise-item">
+        <div class="promise-symbol">iii.</div>
+        <h4>L'âme</h4>
+        <p>Réaligner tes journées avec ce qui plaît à Allah — pour que chaque action devienne adoration.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal" style="background: var(--ivory-deep);">
+  <div class="container">
+    <div class="section-eyebrow">Le protocole</div>
+    <h2 class="section-title">Quatre piliers, sept <em>jours</em>.</h2>
+    <div class="days-grid">
+      <div class="day-card">
+        <div class="day-num">Jour 1</div>
+        <h3>Le rythme du sommeil</h3>
+        <p>Aligner ton sommeil sur le cycle Sunnah : dormir tôt après ‘Isha, se réveiller pour Fajr. Reset hormonal complet.</p>
+      </div>
+      <div class="day-card">
+        <div class="day-num">Jour 2</div>
+        <h3>La routine du matin</h3>
+        <p>5 micro-habitudes pour démarrer la journée avec baraka : wudu, dhikr, mouvement doux, petit-déjeuner Sunnah.</p>
+      </div>
+      <div class="day-card">
+        <div class="day-num">Jour 3</div>
+        <h3>Le dhikr pour la clarté</h3>
+        <p>Comment le rappel d'Allah reprogramme ton cerveau, réduit le cortisol, et purifie le cœur — preuves neuroscientifiques.</p>
+      </div>
+      <div class="day-card">
+        <div class="day-num">Jour 4</div>
+        <h3>La routine du soir</h3>
+        <p>Le protocole pour clôturer ta journée en paix : prières, gratitude, invocations, sommeil réparateur.</p>
+      </div>
+    </div>
+    <p class="days-note">+ 3 jours d'intégration et de progression douce.</p>
+  </div>
+</section>
+
+<section class="inside reveal">
+  <div class="container">
+    <div class="inside-grid">
+      <div>
+        <div class="section-eyebrow">Aperçu du contenu</div>
+        <h2 class="section-title">Ce que tu vas <em>découvrir</em>.</h2>
+        <ul class="inside-list">
+          <li>Pourquoi se lever avant Fajr optimise ton cortisol et ta clarté mentale</li>
+          <li>Les 3 aliments Sunnah à intégrer chaque matin pour une énergie stable</li>
+          <li>Comment le dhikr active ton système parasympathique (étude à l'appui)</li>
+          <li>Le rituel du soir pour un sommeil profond et un réveil léger</li>
+          <li>L'intention quotidienne qui transforme chaque action en adoration</li>
+        </ul>
+      </div>
+      <div class="inside-visual">
+        <div class="inside-visual-text">
+          <div class="symbol">7</div>
+          <h4>Reset ton corps<br>avec la Sunnah</h4>
+          <p>Protocole · 7 jours</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bridge reveal" id="ebook">
+  <div class="container">
+    <div class="section-eyebrow bridge-eyebrow">Pour aller plus loin</div>
+    <h2 class="section-title">Quand 7 jours <em>ne suffisent plus</em>.</h2>
+    <p class="bridge-text">Reset ton corps avec la Sunnah est une porte d'entrée. Si tu veux te libérer de tes blocages intérieurs grâce à la psychologie islamique — corps, esprit et cœur — l'ebook complet t'accompagne sur 21 jours.</p>
+    <div class="ebook-card">
+      <div class="ebook-badge">L'ebook complet</div>
+      <h3>Reset ton cœur</h3>
+      <p class="ebook-subtitle">Tazkiya · Reprogrammer son cœur en 21 jours</p>
+      <div class="ebook-divider"></div>
+      <div class="price-row">
+        <span class="price-old">25€</span>
+        <span class="price">17€</span>
+        <span class="price-discount">-32%</span>
+      </div>
+      <p class="price-meta">Téléchargement immédiat — Paiement sécurisé</p>
+      <ul class="ebook-features">
+        <li>Transformer ton état d'esprit et dépasser tes blocages</li>
+        <li>Réduire ta dépendance aux distractions</li>
+        <li>Installer des habitudes spirituelles durables</li>
+        <li>Retrouver un cœur stable et apaisé</li>
+      </ul>
+      <p class="ebook-tagline">Lis-le une fois. <em>Comprends-toi pour toujours.</em></p>
+      <a href="#" class="cta-btn-light">
+        <span>Commencer maintenant</span>
+        <span>→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="final reveal">
+  <div class="container">
+    <p class="final-quote">Les petites actions constantes sont plus puissantes que la <em>perfection irrégulière</em>.</p>
+    <a href="https://www.instagram.com/" class="cta-btn">
+      <span>Recevoir le protocole gratuit</span>
+      <span class="arrow">→</span>
+    </a>
+    <div class="cta-meta" style="margin-top: 32px;">
+      <span><span class="dot"></span> Envoie-moi "RESET" en DM Instagram</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="logo">Reset <em>ton cœur</em></div>
+    <p>© 2026 Reset ton cœur — <a href="https://www.instagram.com/">Instagram</a></p>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
